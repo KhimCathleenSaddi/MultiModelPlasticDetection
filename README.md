@@ -1,3 +1,3 @@
 ## Citation
 
-Saddi, K. C. Multi-Model River Plastic Detection. https://github.com/khmSDDi/MultiModelPlasticDetection
+Saddi, K. C. (2026). Multi-Model River Plastic Detection. https://github.com/khmSDDi/MultiModelPlasticDetection
