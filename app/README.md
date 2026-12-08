@@ -3,6 +3,18 @@
 This app is self-contained and does not load or depend on the notebook in
 `notebooks/`.
 
+## Add models and sample images
+
+Place Ultralytics detection or segmentation `.pt` weights in `weights/`.
+Subfolders are supported and shown in the model picker. The app does not bundle
+weights; add your trained weights before running inference.
+
+Put optional sample images (`.bmp`, `.jpeg`, `.jpg`, `.png`, or `.webp`) in
+`images_sample/`. Users can alternatively upload an image. Select one or more
+weights and the app displays each model's results separately, along with
+detection confidence and bounding-box details. It does not merge detections
+into an ensemble or consensus.
+
 ## Run locally
 
 From the repository root:
@@ -21,4 +33,5 @@ On Windows, activate the environment with `.venv\Scripts\activate`.
 
 Connect the repository, set the app's root directory to `app`, and select
 `app.py` as the entry point. The `requirements.txt` in this directory contains
-the app's Python dependencies.
+the app's Python dependencies. Add weights and sample images to their matching
+folders within `app/`.
