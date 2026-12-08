@@ -33,5 +33,8 @@ On Windows, activate the environment with `.venv\Scripts\activate`.
 
 Connect the repository, set the app's root directory to `app`, and select
 `app.py` as the entry point. The `requirements.txt` in this directory contains
-the app's Python dependencies. Add weights and sample images to their matching
-folders within `app/`.
+the app's Python dependencies. The repository-root `packages.txt` contains
+system libraries needed by standard `opencv-python`. In the app's Advanced
+settings, select Python 3.12 to use a runtime supported by the app's native
+dependencies. Add weights and sample images to their matching folders within
+`app/`.
